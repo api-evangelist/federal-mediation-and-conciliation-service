@@ -17,6 +17,9 @@ artifacts:
   data-model/federal-mediation-and-conciliation-service-data-model.yml:
     method: derived
     evidence: declared in the artifact
+  eligibility/federal-mediation-and-conciliation-service-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/federal-mediation-and-conciliation-service-problem-types.yml:
     method: unknown
     evidence: no authorship recorded
@@ -29,10 +32,13 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -98,6 +104,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/federal-mediation-and-conciliation-service-lifecycle.yml:
     method: unknown
     evidence: no authorship recorded
@@ -122,6 +131,9 @@ artifacts:
   plans/federal-mediation-and-conciliation-service-plans-pricing.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/federal-mediation-and-conciliation-service-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/federal-mediation-and-conciliation-service-rate-limits.yml:
     method: unknown
     evidence: no authorship recorded
@@ -143,6 +155,9 @@ artifacts:
   skills/federal-mediation-and-conciliation-service-map-fmcs-service-catalog.md:
     method: unknown
     evidence: no authorship recorded
+  terms/federal-mediation-and-conciliation-service-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   well-known/federal-mediation-and-conciliation-service-well-known.yml:
     method: unknown
     evidence: no authorship recorded
